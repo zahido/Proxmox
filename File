@@ -1,0 +1,10 @@
+How to Disable the Warning (JavaScript Patch)
+
+1) Navigate to the toolkit directory:
+-- cd /usr/share/javascript/proxmox-widget-toolkit
+
+2) Patch To Disable Subscription:
+-- sed -Ezi.bak "s/(Ext.Msg.show\(\{\s+title: gettext\('No valid sub)/void\(\{ \/\/\1/g" proxmoxlib.js && systemctl restart pveproxy.service
+
+3) Restart the service
+-- systemctl restart pveproxy.service
