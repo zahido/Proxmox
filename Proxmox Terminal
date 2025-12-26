@@ -1,0 +1,7 @@
+1) Check your VM ID:
+-- qm list
+
+2) Then Restart IT:
+-- qm reboot <VMID>
+-- qm stop <VMID>
+-- qm start <VMID>
